@@ -1,0 +1,134 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /PageLabels << /Nums [0 << /P (A101) >> 1 << /P (A102) >>] >> >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 500] /Resources << /Font << /F1 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 500] /Resources << /Font << /F1 5 0 R >> >> /Contents 7 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 1613 >>
+stream
+0.8 w 22 22 676 456 re S
+0.35 w 28 28 664 444 re S
+BT /F1 13 Tf 51 441 Td (TRAINING PLAN / COMMERCIAL INTERIORS) Tj ET
+0.7 w 50 428 m 669 428 l S
+2.6 w 160 170 400 200 re S
+1 w 154 164 412 212 re S
+1.4 w 220 225 100 100 re S
+0.35 w 230 325 m 220 315 l S
+0.35 w 320 315 m 230 225 l S
+0.35 w 240 325 m 220 305 l S
+0.35 w 320 305 m 240 225 l S
+0.35 w 250 325 m 220 295 l S
+0.35 w 320 295 m 250 225 l S
+0.35 w 260 325 m 220 285 l S
+0.35 w 320 285 m 260 225 l S
+0.35 w 270 325 m 220 275 l S
+0.35 w 320 275 m 270 225 l S
+0.35 w 280 325 m 220 265 l S
+0.35 w 320 265 m 280 225 l S
+0.35 w 290 325 m 220 255 l S
+0.35 w 320 255 m 290 225 l S
+0.35 w 300 325 m 220 245 l S
+0.35 w 320 245 m 300 225 l S
+0.35 w 310 325 m 220 235 l S
+0.35 w 320 235 m 310 225 l S
+BT /F1 12 Tf 240 275 Td (5' x 5') Tj ET
+BT /F1 8 Tf 233 256 Td (OBSTRUCTION) Tj ET
+BT /F1 15 Tf 380 286 Td (ROOM 101) Tj ET
+BT /F1 9 Tf 380 265 Td (FLOOR FINISH PLAN) Tj ET
+BT /F1 10 Tf 380 246 Td (200 SF GROSS) Tj ET
+0.7 w 160 384 m 160 405 l S
+0.7 w 156 391 m 164 399 l S
+0.7 w 560 384 m 560 405 l S
+0.7 w 556 391 m 564 399 l S
+0.7 w 148 395 m 572 395 l S
+BT /F1 11 Tf 340 401 Td (20'-0') Tj ET
+0.7 w 123 370 m 147 370 l S
+0.7 w 127 366 m 135 374 l S
+0.7 w 123 170 m 147 170 l S
+0.7 w 127 166 m 135 174 l S
+0.7 w 131 381 m 131 159 l S
+BT /F1 11 Tf 88 267 Td (10'-0') Tj ET
+0.7 w 50 95 m 669 95 l S
+0.7 w 517 95 m 517 42 l S
+BT /F1 9 Tf 51 72 Td (SAMPLE DRAWING / CALIBRATE USING THE 20 FOOT DIMENSION) Tj ET
+BT /F1 8 Tf 51 51 Td (INTERIOR WALL CORNERS ARE THE MEASUREMENT BOUNDARY) Tj ET
+BT /F1 18 Tf 537 71 Td (A101) Tj ET
+BT /F1 9 Tf 537 51 Td (FLOOR PLAN) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 1775 >>
+stream
+0.8 w 22 22 676 456 re S
+0.35 w 28 28 664 444 re S
+BT /F1 13 Tf 51 441 Td (TRAINING PLAN / COMMERCIAL INTERIORS) Tj ET
+0.7 w 50 428 m 669 428 l S
+BT /F1 14 Tf 51 400 Td (FINISH SCHEDULE / GROUND FLOOR) Tj ET
+1 w 50 289 614 99 re S
+0.7 w 50 364 m 664 364 l S
+0.7 w 50 340 m 664 340 l S
+0.7 w 50 316 m 664 316 l S
+0.7 w 125 388 m 125 289 l S
+0.7 w 315 388 m 315 289 l S
+0.7 w 400 388 m 400 289 l S
+BT /F1 10 Tf 57 372 Td (ROOM) Tj ET
+BT /F1 10 Tf 132 372 Td (NAME) Tj ET
+BT /F1 10 Tf 322 372 Td (FINISH) Tj ET
+BT /F1 10 Tf 407 372 Td (SCOPE NOTE) Tj ET
+BT /F1 10 Tf 57 348 Td (101) Tj ET
+BT /F1 10 Tf 132 348 Td (Sales floor) Tj ET
+BT /F1 10 Tf 322 348 Td (LVT-1) Tj ET
+BT /F1 10 Tf 407 348 Td (Luxury vinyl tile) Tj ET
+BT /F1 10 Tf 57 324 Td (102) Tj ET
+BT /F1 10 Tf 132 324 Td (Offices) Tj ET
+BT /F1 10 Tf 322 324 Td (CPT-1) Tj ET
+BT /F1 10 Tf 407 324 Td (Carpet tile) Tj ET
+BT /F1 10 Tf 57 300 Td (103) Tj ET
+BT /F1 10 Tf 132 300 Td (Mechanical) Tj ET
+BT /F1 10 Tf 322 300 Td (-) Tj ET
+BT /F1 10 Tf 407 300 Td (Excluded from flooring scope) Tj ET
+BT /F1 12 Tf 51 262 Td (ROOM 102 / DIAGRAM) Tj ET
+2.1 w 200 250 m 500 250 l S
+2.1 w 500 250 m 500 190 l S
+2.1 w 500 190 m 410 190 l S
+2.1 w 410 190 m 410 130 l S
+2.1 w 410 130 m 200 130 l S
+2.1 w 200 130 m 200 250 l S
+BT /F1 12 Tf 242 215 Td (102 OFFICE) Tj ET
+BT /F1 10 Tf 242 197 Td (CPT-1) Tj ET
+BT /F1 10 Tf 242 178 Td (15 FT WIDE) Tj ET
+BT /F1 9 Tf 51 109 Td (NOTE: FINISH SCHEDULE GOVERNS. VERIFY TRANSITIONS ON PLAN.) Tj ET
+0.7 w 50 95 m 669 95 l S
+0.7 w 517 95 m 517 42 l S
+BT /F1 9 Tf 51 72 Td (SAMPLE DRAWING / CALIBRATE USING THE 20 FOOT DIMENSION) Tj ET
+BT /F1 8 Tf 51 51 Td (INTERIOR WALL CORNERS ARE THE MEASUREMENT BOUNDARY) Tj ET
+BT /F1 18 Tf 537 71 Td (A102) Tj ET
+BT /F1 9 Tf 537 51 Td (FINISH SCHEDULE) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000120 00000 n 
+0000000183 00000 n 
+0000000309 00000 n 
+0000000435 00000 n 
+0000000505 00000 n 
+0000002170 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3997
+%%EOF
